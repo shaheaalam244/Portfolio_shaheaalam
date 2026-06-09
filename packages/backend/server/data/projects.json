@@ -1,0 +1,206 @@
+[
+  {
+    "id": "cine-match-ml",
+    "title": "CineMatch-ML",
+    "description": "A Machine Learning powered movie recommendation engine that finds cinematic matches based on user preferences and viewing history.",
+    "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/CineMatch-ML",
+    "repoUrl": "https://github.com/shahe-aalam/CineMatch-ML",
+    "badge": "Machine Learning",
+    "highlights": [
+      "Data Processing",
+      "Collaborative Filtering",
+      "Content-Based Recommendations"
+    ],
+    "tags": ["Python", "Jupyter Notebook", "Machine Learning"],
+    "company": "Personal",
+    "year": "2024"
+  },
+  {
+    "id": "career-saarthi",
+    "title": "CareerSaarthi",
+    "description": "An intelligent career guidance and mentorship platform built with modern web technologies.",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/CareerSaarthi",
+    "repoUrl": "https://github.com/shahe-aalam/CareerSaarthi",
+    "badge": "Full Stack",
+    "highlights": [
+      "Mentorship Matching",
+      "Interactive Dashboard",
+      "Responsive UI"
+    ],
+    "tags": ["JavaScript", "Web Development", "Frontend"],
+    "company": "Personal",
+    "year": "2024"
+  },
+  {
+    "id": "dr-disease-detector",
+    "title": "Dr_Disease_Detector",
+    "description": "An AI diagnostic tool leveraging machine learning models to detect potential diseases from symptoms and medical data.",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/Dr_Disease_Detector",
+    "repoUrl": "https://github.com/shahe-aalam/Dr_Disease_Detector",
+    "badge": "AI / Healthcare",
+    "highlights": [
+      "Predictive Analytics",
+      "Healthcare AI",
+      "Data Visualization"
+    ],
+    "tags": ["Python", "AI", "Jupyter Notebook"],
+    "company": "Personal",
+    "year": "2024"
+  },
+  {
+    "id": "wellaware-ai",
+    "title": "WellAware_AI",
+    "description": "A comprehensive AI-driven health and wellness tracking application designed to improve personal wellbeing.",
+    "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/WellAware_AI",
+    "repoUrl": "https://github.com/shahe-aalam/WellAware_AI",
+    "badge": "Health Tech",
+    "highlights": [
+      "AI Insights",
+      "Wellness Tracking",
+      "Interactive Interface"
+    ],
+    "tags": ["JavaScript", "AI", "Web"],
+    "company": "Personal",
+    "year": "2025"
+  },
+  {
+    "id": "portfolio-with-backend",
+    "title": "PortFolio_WithBackend",
+    "description": "My personal portfolio application featuring a custom dynamic backend, integrated admin dashboard, and modern responsive UI.",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/PortFolio_WithBackend",
+    "repoUrl": "https://github.com/shahe-aalam/PortFolio_WithBackend",
+    "badge": "Full Stack",
+    "highlights": [
+      "Admin Dashboard",
+      "RESTful API",
+      "React UI"
+    ],
+    "tags": ["TypeScript", "Node.js", "React"],
+    "company": "Personal",
+    "year": "2025"
+  },
+  {
+    "id": "velvet-whisk",
+    "title": "Velvet-Whisk",
+    "description": "A sleek, Python-based application for managing and streamlining bakery operations.",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/Velvet-Whisk",
+    "repoUrl": "https://github.com/shahe-aalam/Velvet-Whisk",
+    "badge": "Backend",
+    "highlights": [
+      "Inventory Management",
+      "Order Tracking",
+      "Python Automations"
+    ],
+    "tags": ["Python", "Backend", "App"],
+    "company": "Personal",
+    "year": "2024"
+  },
+  {
+    "id": "errorpilot",
+    "title": "errorpilot",
+    "description": "An advanced error tracking and debugging tool tailored for TypeScript applications.",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/errorpilot",
+    "repoUrl": "https://github.com/shahe-aalam/errorpilot",
+    "badge": "DevTools",
+    "highlights": [
+      "Error Tracking",
+      "Type Safety",
+      "Developer Experience"
+    ],
+    "tags": ["TypeScript", "NPM", "DevTools"],
+    "company": "Personal",
+    "year": "2024"
+  },
+  {
+    "id": "gdg-bansal",
+    "title": "GDG_Bansal",
+    "description": "The official community platform and website for the Google Developer Group at Bansal Institute.",
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/GDG_Bansal",
+    "repoUrl": "https://github.com/shahe-aalam/GDG_Bansal",
+    "badge": "Community",
+    "highlights": [
+      "Event Management",
+      "Community Hub",
+      "Modern Frontend"
+    ],
+    "tags": ["TypeScript", "Community", "Web"],
+    "company": "GDG",
+    "year": "2024"
+  },
+  {
+    "id": "anom-ecommerce",
+    "title": "Anom_eCommerce",
+    "description": "A beautifully designed static eCommerce frontend, optimizing performance and user experience.",
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/Anom_eCommerce",
+    "repoUrl": "https://github.com/shahe-aalam/Anom_eCommerce",
+    "badge": "Frontend",
+    "highlights": [
+      "Responsive Layout",
+      "CSS Animations",
+      "Product Gallery"
+    ],
+    "tags": ["HTML", "CSS", "eCommerce"],
+    "company": "Personal",
+    "year": "2023"
+  },
+  {
+    "id": "pokedex-project",
+    "title": "Pokedex_Project",
+    "description": "A dynamic Pokédex web application fetching and displaying data from a public API.",
+    "image": "https://images.unsplash.com/photo-1613771404784-3a5686aa2be3?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/Pokedex_Project",
+    "repoUrl": "https://github.com/shahe-aalam/Pokedex_Project",
+    "badge": "API Integration",
+    "highlights": [
+      "REST APIs",
+      "Data Fetching",
+      "Interactive UI"
+    ],
+    "tags": ["JavaScript", "API", "Frontend"],
+    "company": "Personal",
+    "year": "2023"
+  },
+  {
+    "id": "astro-platform-starter",
+    "title": "astro-platform-starter",
+    "description": "A high-performance foundational starter template for building rapid platform websites using Astro.",
+    "image": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&q=80&w=800",
+    "liveUrl": "https://github.com/shahe-aalam/astro-platform-starter",
+    "repoUrl": "https://github.com/shahe-aalam/astro-platform-starter",
+    "badge": "Architecture",
+    "highlights": [
+      "Astro Framework",
+      "SSG Optimization",
+      "Developer Ready"
+    ],
+    "tags": ["Astro", "Performance", "Starter"],
+    "company": "Personal",
+    "year": "2024"
+  },
+  {
+    "id": "home-sarthi",
+    "title": "HomeSarthi: Rooms, PG & Flats",
+    "description": "A comprehensive mobile application available on the Play Store for discovering, listing, and booking rooms, PGs, and flats seamlessly.",
+    "image": "/homesarthi.png",
+    "liveUrl": "https://play.google.com/store/apps/details?id=com.homesarthi.mobile",
+    "repoUrl": "",
+    "badge": "Mobile App",
+    "highlights": [
+      "Property Listings",
+      "Rooms & PG Finder",
+      "User Friendly App"
+    ],
+    "tags": ["App Developer", "Mobile App", "Property"],
+    "company": "HomeSarthi",
+    "year": "2024"
+  }
+]

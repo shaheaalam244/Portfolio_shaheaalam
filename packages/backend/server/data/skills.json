@@ -1,0 +1,47 @@
+[
+  {
+    "id": "languages",
+    "name": "Python, Java, JavaScript, C, C++",
+    "founderOf": "Languages"
+  },
+  {
+    "id": "frontend",
+    "name": "React, React Native, Vue.js, Next.js",
+    "founderOf": "Frontend"
+  },
+  {
+    "id": "backend",
+    "name": "Node.js, Express.js, FastAPI, Flask",
+    "founderOf": "Backend"
+  },
+  {
+    "id": "ml-ai",
+    "name": "TensorFlow, PyTorch, Scikit-learn",
+    "founderOf": "Machine Learning"
+  },
+  {
+    "id": "data-science",
+    "name": "Pandas, Numpy, Scipy, Matplotlib, OpenCV",
+    "founderOf": "Data Science"
+  },
+  {
+    "id": "cloud-hosting",
+    "name": "AWS, Vercel, Netlify, Render, Cloudflare",
+    "founderOf": "Cloud & Hosting"
+  },
+  {
+    "id": "database",
+    "name": "MongoDB, Firebase",
+    "founderOf": "Databases"
+  },
+  {
+    "id": "tools",
+    "name": "Git, GitHub, Nginx, Vite, Esbuild",
+    "founderOf": "Tools & Infrastructure"
+  },
+  {
+    "id": "scripting",
+    "name": "Powershell, Streamlit, Nodemon, Anaconda",
+    "founderOf": "Scripting & Environments"
+  }
+]
